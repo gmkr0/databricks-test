@@ -1,0 +1,11 @@
+resources:
+  pipelines:
+    Autoloadertest:
+      name: Autoloadertest
+      libraries:
+        - glob:
+            include: ../src/Autoloadertest/transformations/**
+      serverless: true
+      catalog: ${var.catalog}
+      schema: ${var.schema}
+      root_path: ../src/Autoloadertest
